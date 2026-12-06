@@ -20,10 +20,6 @@ export const lectureTime = (duration) => {
     return `${hours ? `${hours}:` : ''} ${minutes}:${seconds}`
 }
 
-export const avgRating = (ratings) => (
-    ratings.reduce((sum, r) => sum + r.rating, 0) / (ratings.length || 1)
-)
-
 export const allLecturesAndTime = (units) => {
     let allLectures = 0;
     let totalDuration = 0;
