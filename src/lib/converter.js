@@ -17,7 +17,7 @@ export const lectureTime = (duration) => {
     const minutes = Math.floor((duration % 3600) / 60)
     const seconds = String(duration % 60).padStart(2, 0)
 
-    return `${hours ? `${hours}:` : ''} ${minutes}:${seconds}`
+    return `${hours ? `${hours}:` : ''}${minutes}:${seconds}`
 }
 
 export const allLecturesAndTime = (units) => {
