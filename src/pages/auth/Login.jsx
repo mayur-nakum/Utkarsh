@@ -73,7 +73,7 @@ export default function Login() {
 
       <div className="fixed top-5 left-5 hover:top-4.5 transition-all duration-300">
         <Link to='/' className="flex gap-1.5 items-center text-zinc-500 text-sm hover:text-black">
-          <RiArrowLeftUpLine size={20} /> Back to Courses
+          <RiArrowLeftUpLine size={20} /> Back to Home
         </Link>
       </div>
     </div>
