@@ -40,13 +40,10 @@ export const AuthProvider = ({ children }) => {
     useEffect(() => {
         const refresh = async () => {
             try {
-                if (localStorage.getItem("isLogin") !== "true") {
-                    setLoading(false);
-                    return;
+                if (localStorage.getItem("isLogin") == "true") {
+                    const { data } = await api.post("/auth/refresh");
+                    await setAuth(data.accessToken);
                 }
-
-                const { data } = await api.post("/auth/refresh");
-                await setAuth(data.accessToken);
             } catch {
                 clearAuth();
             } finally {
